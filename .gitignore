@@ -1,0 +1,23 @@
+
+# Raw WIC corpus
+data/raw/
+
+# Large intermediate data
+data/interim/parsed_articles.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+
+# Temporary downloads
+*.zip
+
+# OS files
+.DS_Store

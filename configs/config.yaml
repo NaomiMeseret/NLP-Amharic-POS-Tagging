@@ -1,0 +1,23 @@
+
+seed: 42
+
+paths:
+  raw_corpus: data/raw/wic/wic.vert
+  parsed_articles: data/interim/parsed_articles.json
+  parsing_errors: data/interim/parsing_errors.json
+
+  train: data/processed/train/train.tsv
+  validation: data/processed/validation/validation.tsv
+  test: data/processed/test/test.tsv
+
+  statistics: reports/
+
+split:
+  train: 0.80
+  validation: 0.10
+  test: 0.10
+
+hmm:
+  # Replace these with the candidates agreed upon by the team.
+  alpha_candidates: []
+  k_candidates: []
