@@ -1,0 +1,237 @@
+[
+  {
+    "line": 10941,
+    "reason": "Recovered missing PUNC tag",
+    "content": "።\t::"
+  },
+  {
+    "line": 20093,
+    "reason": "Empty word or POS tag",
+    "content": "\tV\t"
+  },
+  {
+    "line": 23201,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 28925,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 34243,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1 298\t1 298"
+  },
+  {
+    "line": 42943,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 47016,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 47993,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 52799,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 56513,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 56522,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 58318,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 58588,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 58594,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 58617,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 58621,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 58630,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 74923,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 82453,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 83406,
+    "reason": "Empty word or POS tag",
+    "content": "\tV\t"
+  },
+  {
+    "line": 85681,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 88676,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 106564,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 109035,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 114921,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 117864,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 118947,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 121081,
+    "reason": "Unexpected number of columns: 2",
+    "content": "75\t75"
+  },
+  {
+    "line": 126525,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 130074,
+    "reason": "Empty word or POS tag",
+    "content": "\tVN\t"
+  },
+  {
+    "line": 133472,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 139191,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 148983,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 150187,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 153740,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 153870,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 153919,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 153972,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 154010,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 157406,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 166569,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 166576,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 166584,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 172420,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  },
+  {
+    "line": 174123,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 192283,
+    "reason": "Unexpected number of columns: 2",
+    "content": "1\t1"
+  },
+  {
+    "line": 196110,
+    "reason": "Empty word or POS tag",
+    "content": "\tPUNC\t"
+  }
+]
