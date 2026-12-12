@@ -1,0 +1,182 @@
+[
+  {
+    "article_id": "mes16a3.htm",
+    "sentence_id": 1,
+    "raw_text": "ለኢትዮጵያ አዲስ አመትና መስቀል ደመራን ለማየት 2ሺ 356 ቱሪስቶች ሀገር ቤት ገቡ ።",
+    "tokens": [
+      "ለኢትዮጵያ",
+      "አዲስ",
+      "አመትና",
+      "መስቀል",
+      "ደመራን",
+      "ለማየት",
+      "2ሺ 356",
+      "ቱሪስቶች",
+      "ሀገር",
+      "ቤት",
+      "ገቡ",
+      "።"
+    ],
+    "unk_flags": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "mapped_to_unk_words": [
+      "ደመራን",
+      "2ሺ 356",
+      "ገቡ"
+    ],
+    "unk_details": [
+      {
+        "word": "ደመራን",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      },
+      {
+        "word": "2ሺ 356",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      },
+      {
+        "word": "ገቡ",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      }
+    ],
+    "gold_tags": [
+      "NP",
+      "ADJ",
+      "NC",
+      "N",
+      "N",
+      "NP",
+      "NUMCR",
+      "N",
+      "N",
+      "N",
+      "V",
+      "PUNC"
+    ]
+  },
+  {
+    "article_id": "tik23a10.htm",
+    "sentence_id": 1,
+    "raw_text": "እነ አቶ ተወልደ ወልደማርያም ህወሀት ላይ ያቀረቡት ክስ ውድቅ ሆነ ።",
+    "tokens": [
+      "እነ አቶ",
+      "ተወልደ",
+      "ወልደማርያም",
+      "ህወሀት",
+      "ላይ",
+      "ያቀረቡት",
+      "ክስ",
+      "ውድቅ",
+      "ሆነ",
+      "።"
+    ],
+    "unk_flags": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "mapped_to_unk_words": [
+      "ተወልደ"
+    ],
+    "unk_details": [
+      {
+        "word": "ተወልደ",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      }
+    ],
+    "gold_tags": [
+      "ADJ",
+      "N",
+      "N",
+      "N",
+      "PREP",
+      "VP",
+      "N",
+      "ADJ",
+      "V",
+      "PUNC"
+    ]
+  },
+  {
+    "article_id": "hed04a7.htm",
+    "sentence_id": 1,
+    "raw_text": "በሶማሌ ክልል 11 ተሽከርካሪዎችና አምቡላንሶች ለጤና ተቋማት ተከፋፈሉ ።",
+    "tokens": [
+      "በሶማሌ",
+      "ክልል",
+      "11",
+      "ተሽከርካሪዎችና",
+      "አምቡላንሶች",
+      "ለጤና",
+      "ተቋማት",
+      "ተከፋፈሉ",
+      "።"
+    ],
+    "unk_flags": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "mapped_to_unk_words": [
+      "ተሽከርካሪዎችና",
+      "አምቡላንሶች",
+      "ተከፋፈሉ"
+    ],
+    "unk_details": [
+      {
+        "word": "ተሽከርካሪዎችና",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      },
+      {
+        "word": "አምቡላንሶች",
+        "training_count": 0,
+        "unk_reason": "never_in_training"
+      },
+      {
+        "word": "ተከፋፈሉ",
+        "training_count": 1,
+        "unk_reason": "frequency_<=_k"
+      }
+    ],
+    "gold_tags": [
+      "NP",
+      "N",
+      "NUMCR",
+      "NC",
+      "N",
+      "NP",
+      "N",
+      "V",
+      "PUNC"
+    ]
+  }
+]
