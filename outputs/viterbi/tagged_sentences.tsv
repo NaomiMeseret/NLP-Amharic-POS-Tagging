@@ -1,0 +1,32 @@
+Sentence ID	Word	Predicted tag	Is_UNK
+1	ለኢትዮጵያ	NP	False
+1	አዲስ	ADJ	False
+1	አመትና	NC	False
+1	መስቀል	N	False
+1	ደመራን	N	True
+1	ለማየት	VP	False
+1	2ሺ 356	NP	True
+1	ቱሪስቶች	N	False
+1	ሀገር	N	False
+1	ቤት	N	False
+1	ገቡ	V	True
+1	።	PUNC	False
+2	እነ አቶ	ADJP	False
+2	ተወልደ	N	True
+2	ወልደማርያም	N	False
+2	ህወሀት	N	False
+2	ላይ	PREP	False
+2	ያቀረቡት	VREL	False
+2	ክስ	N	False
+2	ውድቅ	ADJ	False
+2	ሆነ	AUX	False
+2	።	PUNC	False
+3	በሶማሌ	NP	False
+3	ክልል	N	False
+3	11	NUMCR	False
+3	ተሽከርካሪዎችና	N	True
+3	አምቡላንሶች	VP	True
+3	ለጤና	NP	False
+3	ተቋማት	N	False
+3	ተከፋፈሉ	V	True
+3	።	PUNC	False
