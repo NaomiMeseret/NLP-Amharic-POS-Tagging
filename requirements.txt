@@ -1,2 +1,7 @@
 PyYAML
 pytest
+numpy
+matplotlib
+seaborn
+pandas
+scikit-learn

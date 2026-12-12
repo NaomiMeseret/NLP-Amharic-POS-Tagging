@@ -18,6 +18,5 @@ split:
   test: 0.10
 
 hmm:
-  # Replace these with the candidates agreed upon by the team.
-  alpha_candidates: []
-  k_candidates: []
+  alpha_candidates: [1, 0.1, 0.01]
+  k_candidates: [1, 2]
