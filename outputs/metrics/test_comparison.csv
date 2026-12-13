@@ -1,0 +1,4 @@
+System,Accuracy,Known accuracy,Unknown accuracy,Macro F1,Weighted F1,Tokens,Known tokens,Unknown tokens
+HMM,0.7963,0.8976,0.3249,0.5743,0.7931,21211,17459,3752
+Baseline,0.8221,0.9069,0.4272,0.5912,0.815,21211,17459,3752
+Baseline (same V),0.7952,0.9069,0.2753,0.559,0.7858,21211,17459,3752

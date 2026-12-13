@@ -1,0 +1,6 @@
+gold,predicted,count,share_of_gold_tag
+N,NP,379,0.0503
+VP,NP,237,0.1546
+NP,N,234,0.0672
+NP,VP,207,0.0595
+VP,N,156,0.1018
