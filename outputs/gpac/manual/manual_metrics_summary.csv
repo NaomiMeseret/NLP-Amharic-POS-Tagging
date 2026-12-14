@@ -1,0 +1,11 @@
+metric,value
+sentences,20.0
+tokens,267.0
+correct,140.0
+errors,127.0
+accuracy,0.5243
+macro_f1_all_tags,0.4066
+macro_f1_gold_tags_only,0.4235
+weighted_f1,0.5132
+tags_in_gold,24.0
+tags_only_predicted,1.0
