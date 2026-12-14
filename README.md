@@ -1,10 +1,8 @@
 # Amharic POS Tagger with HMM and Viterbi
 
-**Project specification summary — December 2026**
-
 ## Project description
 
-This group project builds a supervised, first-order Hidden Markov Model (HMM) part-of-speech tagger for Amharic. The model is trained on the annotated WIC corpus, decodes sentences with a Viterbi algorithm implemented from scratch, and is intended to tag unannotated text from the GPAC corpus.
+This project builds a supervised, first-order Hidden Markov Model (HMM) part-of-speech tagger for Amharic. The model is trained on the annotated WIC corpus, decodes sentences with a Viterbi algorithm implemented from scratch, and is intended to tag unannotated text from the GPAC corpus.
 
 Part-of-speech tagging assigns each word a grammatical category, such as noun, verb, adjective, or punctuation, using the word and its context. In this HMM, POS tags are the hidden states and word tokens are the observations. The model estimates three parameter sets from labeled sentences using maximum-likelihood relative-frequency counts:
 
