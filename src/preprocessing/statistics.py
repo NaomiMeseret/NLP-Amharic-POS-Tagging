@@ -57,7 +57,10 @@ def save_statistics(datasets, output_dir):
                 stats["unique_tags"]
             ])
 
-            all_tag_counts.update(stats["tag_counts"])
+            # "overall" duplicates the union of the three split datasets.
+            # Keep it in the summary table, but count tags from the splits only.
+            if name != "overall":
+                all_tag_counts.update(stats["tag_counts"])
 
     total_tokens = sum(all_tag_counts.values())
 
