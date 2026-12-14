@@ -12,18 +12,6 @@ Part-of-speech tagging assigns each word a grammatical category, such as noun, v
 
 The decoder uses the HMM probabilities to find the most likely tag sequence for each sentence. Smoothing handles unseen events, and words outside the effective training vocabulary map to `<UNK>`. Forward–Backward and Baum–Welch are outside this project’s scope; the project is supervised and does not train an HMM from untagged text.
 
-## Learning objectives
-
-By completing the assignment, students practice how to:
-
-1. Define POS tagging and explain why it is useful for downstream natural-language processing.
-2. Describe a first-order HMM, including its states, observations, π, A, B, the Markov assumption, and the output-independence assumption.
-3. Convert a vertical-format corpus into sentence-level word and tag sequences while preserving sentence and article boundaries.
-4. Estimate π, A, and B from counts and smooth probabilities for unseen events.
-5. Implement Viterbi in log space with backpointers and trace the algorithm by hand on a short sentence.
-6. Evaluate a tagger with accuracy, per-tag precision, recall and F1, macro and weighted F1, and a confusion matrix.
-7. Apply a tagger to out-of-domain text and analyze the causes of its errors.
-
 ## Assignment workflow
 
 The complete assignment proceeds in this order:
