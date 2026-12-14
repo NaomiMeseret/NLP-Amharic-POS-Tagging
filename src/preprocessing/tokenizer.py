@@ -1,35 +1,56 @@
-def tokenize(text: str, vocabulary=None):
-    """
-    Shared tokenizer for training/evaluation, the integrated tagger, and GPAC.
-    Uses longest-match segmentation for multiword expressions present in `vocabulary`,
-    falling back to whitespace splitting when `vocabulary` is None or empty.
+import re
+
+
+_L = r"[\u1200-\u135A]"  # Ethiopic letters
+_W = r"[\w\u135D-\u135F]"  # Include Ethiopic combining marks
+
+TOKEN_RE = re.compile(
+    rf"""
+    (?<!\w)(?:{_L}{{1,2}}[./])+{_L}+       # Amharic abbreviations: ዓ.ም, ት/ቤት
+    | {_W}+(?:(?<=\d)[.,:/](?=\d){_W}+)* # Words and numbers such as 3.5, 1,000
+    | ፡፡ | \.\.\.                       # Combined marks and ellipsis
+    | [^\w\s]                            # Other punctuation, one per token
+    """,
+    re.VERBOSE,
+)
+
+
+def tokenize(text: str, vocabulary=None) -> list[str]:
+    """Tokenize text while preserving Ethiopic abbreviations and decimals.
+
+    Punctuation is normally returned as standalone tokens. Ethiopic forms
+    matching the abbreviation rule (for example, ``ዓ.ም`` and ``ት/ቤት``),
+    numeric separators (for example, ``3.5``), and ellipses are kept together.
+    When a vocabulary is supplied, adjacent tokens are greedily merged into
+    the longest matching multiword vocabulary entry.
     """
     if not isinstance(text, str):
         raise TypeError("Input must be a string")
 
-    words = text.split()
-    if not vocabulary:
+    words = TOKEN_RE.findall(text)
+
+    # Only multiword vocabulary entries matter for merging.
+    mwes = {}
+    for entry in vocabulary or ():
+        if not isinstance(entry, str) or not any(char.isspace() for char in entry):
+            continue
+        parts = tuple(TOKEN_RE.findall(entry))
+        if len(parts) > 1:
+            mwes[parts] = entry
+
+    if not mwes:
         return words
 
-    vocab_by_len = {}
-    for entry in vocabulary:
-        parts = entry.split()
-        if parts:
-            vocab_by_len.setdefault(len(parts), set()).add(entry)
-
-    max_len = max(vocab_by_len, default=1)
+    max_len = max(map(len, mwes))
     tokens = []
     i = 0
     while i < len(words):
-        matched = None
-        for length in range(min(max_len, len(words) - i), 0, -1):
-            candidate = " ".join(words[i:i + length])
-            if candidate in vocab_by_len.get(length, set()):
-                matched = candidate
-                i += length
+        for n in range(min(max_len, len(words) - i), 1, -1):
+            match = mwes.get(tuple(words[i:i + n]))
+            if match is not None:
+                tokens.append(match)
+                i += n
                 break
-        if matched is not None:
-            tokens.append(matched)
         else:
             tokens.append(words[i])
             i += 1
